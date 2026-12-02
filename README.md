@@ -206,6 +206,9 @@ The guards run on Node.js: with `node` on your `PATH` they work out of the box; 
 
 ### 🪟 Memento beside the chat (optional mod)
 
+[![reach](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/AndreySukhanov--memento--memento-panel-reach.svg)](https://mods.aidojo.si/mods/AndreySukhanov--memento--memento-panel/)
+[![validates](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/AndreySukhanov--memento--memento-panel-validates.svg)](https://mods.aidojo.si/mods/AndreySukhanov--memento--memento-panel/)
+
 On Claude Code 2.1.287 or later, one more install puts the memory beside the chat:
 
 ```
